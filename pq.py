@@ -3,6 +3,8 @@
 # Modified by: Harris Adam
 # Please try to write this yourself without using an LLM.
 
+
+
 def parent(i):
     return (i - 1) // 2
 
